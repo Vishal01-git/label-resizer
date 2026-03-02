@@ -4,7 +4,7 @@ import io
 import os
 
 # Optimize for Mobile: Use 'centered' layout
-st.set_page_config(page_title="Jewelry Label Tool", layout="centered")
+st.set_page_config(page_title="Label Resizer Tool", layout="centered")
 
 # Custom CSS to make buttons larger on mobile touchscreens
 st.markdown("""
